@@ -15,7 +15,5 @@
 * [gulimall-sms](https://github.com/hello-github-ui/gulimall-admin-vue-app/wiki/gulimall-sms)
 * [gulimall-ums](https://github.com/hello-github-ui/gulimall-admin-vue-app/wiki/gulimall-ums)
 * [gulimall-wms](https://github.com/hello-github-ui/gulimall-admin-vue-app/wiki/gulimall-wms)
-
-## 集群部署
-
-* [集群部署](https://github.com/hello-github-ui/gulimall-admin-vue-app/wiki/谷粒商城-集群部署-图.pdf)
+* [pms_catelog](https://github.com/hello-github-ui/gulimall-admin-vue-app/wiki/pms_catelog)
+* [sys_menus](https://github.com/hello-github-ui/gulimall-admin-vue-app/wiki/sys_menus)

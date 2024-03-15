@@ -1,8 +1,8 @@
-## 谷粒商城架构图
+## 架构图
 
 * [谷粒商城架构图](https://github.com/hello-github-ui/gulimall-admin-vue-app/wiki/谷粒商城架构图)
 
-## 谷粒商城分布式
+## 分布式
 
 * [谷粒商城-分布式基础-图](https://github.com/hello-github-ui/gulimall-admin-vue-app/wiki/谷粒商城-分布式基础-图)
 * [谷粒商城-分布式高级-图](https://github.com/hello-github-ui/gulimall-admin-vue-app/wiki/谷粒商城-分布式高级-图)
@@ -16,6 +16,6 @@
 * [gulimall-ums](https://github.com/hello-github-ui/gulimall-admin-vue-app/wiki/gulimall-ums)
 * [gulimall-wms](https://github.com/hello-github-ui/gulimall-admin-vue-app/wiki/gulimall-wms)
 
-## Information
+## 集群部署
 
-* [Change Log](https://github.com/onevcat/Kingfisher/blob/master/CHANGELOG.md)
+* [集群部署](https://github.com/hello-github-ui/gulimall-admin-vue-app/wiki/谷粒商城-集群部署-图.pdf)
